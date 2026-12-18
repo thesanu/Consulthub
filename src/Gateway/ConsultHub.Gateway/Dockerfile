@@ -11,7 +11,7 @@ RUN dotnet restore src/Gateway/ConsultHub.Gateway/ConsultHub.Gateway.csproj
 COPY src/ src/
 RUN dotnet publish src/Gateway/ConsultHub.Gateway/ConsultHub.Gateway.csproj -c Release -o /app/publish --no-restore
 
-FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS final
 RUN apt-get update \
     && apt-get install -y --no-install-recommends curl \
     && rm -rf /var/lib/apt/lists/*
