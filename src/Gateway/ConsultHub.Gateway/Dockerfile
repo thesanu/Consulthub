@@ -1,6 +1,6 @@
 # Build from the repository root:
 #   docker build -f src/Gateway/ConsultHub.Gateway/Dockerfile -t consulthub-gateway .
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 COPY global.json Directory.Build.props Directory.Packages.props ./
 COPY src/BuildingBlocks/ConsultHub.Shared/ConsultHub.Shared.csproj src/BuildingBlocks/ConsultHub.Shared/
