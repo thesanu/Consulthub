@@ -14,7 +14,7 @@ jobs:
       - run: dotnet restore ConsultHub.sln
       - run: dotnet build ConsultHub.sln --no-restore -c Release
       - run: dotnet test ConsultHub.sln --no-build -c Release --logger "trx;LogFileName=results.trx"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with: { name: test-results, path: "**/TestResults/*.trx" }
 
