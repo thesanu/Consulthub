@@ -1,0 +1,183 @@
+name: consulthub
+
+# Settings every .NET service shares. Secrets come from .env (never commit it).
+x-service-env: &service-env
+  ASPNETCORE_ENVIRONMENT: Production
+  Jwt__SigningKey: ${JWT_SIGNING_KEY:?set JWT_SIGNING_KEY in .env (openssl rand -base64 48)}
+  Internal__ApiKey: ${INTERNAL_API_KEY:?set INTERNAL_API_KEY in .env (openssl rand -base64 32)}
+  Database__Provider: PostgreSql
+  Database__Mode: Migrate
+  KeyVault__Uri: ${AZURE_KEY_VAULT_URI:-}
+  Sentry__Dsn: ${SENTRY_DSN:-}
+  ApplicationInsights__ConnectionString: ${APPLICATIONINSIGHTS_CONNECTION_STRING:-}
+  OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+  OTEL_EXPORTER_OTLP_HEADERS: ${OTEL_EXPORTER_OTLP_HEADERS:-}
+  OTEL_EXPORTER_OTLP_PROTOCOL: ${OTEL_EXPORTER_OTLP_PROTOCOL:-http/protobuf}
+
+x-healthcheck: &service-health
+  test: ["CMD", "curl", "-fsS", "http://localhost:8080/health/ready"]
+  interval: 10s
+  timeout: 3s
+  retries: 12
+
+services:
+  # Local PostgreSQL for trying everything with Docker. In production point the connection strings at Supabase instead.
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: consulthub
+      POSTGRES_USER: ${POSTGRES_USER:?copy .env.example to .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?copy .env.example to .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d consulthub"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--requirepass", "${REDIS_PASSWORD:?copy .env.example to .env}"]
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a $${REDIS_PASSWORD} ping | grep -q PONG"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+
+  identity:
+    build: { context: ., dockerfile: src/Services/Identity/ConsultHub.Identity/Dockerfile }
+    depends_on: { postgres: { condition: service_healthy } }
+    environment:
+      <<: *service-env
+      ConnectionStrings__IdentityPostgreSql: ${IDENTITY_DB_CONNECTION:-Host=postgres;Port=5432;Database=consulthub;Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}}
+      App__WebBaseUrl: ${WEB_ORIGIN:-http://localhost:3000}
+      Services__Notifications: http://notifications:8080/
+      Email__ApiKey: ${EMAIL_API_KEY:-}
+      Email__From: ${EMAIL_FROM:-ConsultHub <onboarding@resend.dev>}
+      Google__ClientId: ${GOOGLE_CLIENT_ID:-}
+      Apple__ClientId: ${APPLE_CLIENT_ID:-}
+      Facebook__AppId: ${FACEBOOK_APP_ID:-}
+      Facebook__AppSecret: ${FACEBOOK_APP_SECRET:-}
+      Msg91__AuthKey: ${MSG91_AUTH_KEY:-}
+      Msg91__OtpTemplateId: ${MSG91_OTP_TEMPLATE_ID:-}
+      Turnstile__SecretKey: ${TURNSTILE_SECRET_KEY:-}
+      Seed__AdminEmail: ${SEED_ADMIN_EMAIL:-}
+      Seed__AdminPassword: ${SEED_ADMIN_PASSWORD:-}
+    healthcheck: *service-health
+
+  core:
+    build: { context: ., dockerfile: src/Services/Core/ConsultHub.Core/Dockerfile }
+    depends_on: { postgres: { condition: service_healthy } }
+    environment:
+      <<: *service-env
+      ConnectionStrings__CorePostgreSql: ${CORE_DB_CONNECTION:-Host=postgres;Port=5432;Database=consulthub;Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}}
+      Services__Identity: http://identity:8080/
+      Services__Ai: http://ai:8080/
+      Services__Billing: http://billing:8080/
+      Services__Notifications: http://notifications:8080/
+    healthcheck: *service-health
+
+  billing:
+    build: { context: ., dockerfile: src/Services/Billing/ConsultHub.Billing/Dockerfile }
+    depends_on: { postgres: { condition: service_healthy } }
+    environment:
+      <<: *service-env
+      ConnectionStrings__BillingPostgreSql: ${BILLING_DB_CONNECTION:-Host=postgres;Port=5432;Database=consulthub;Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}}
+      Services__Notifications: http://notifications:8080/
+      Razorpay__KeyId: ${RAZORPAY_KEY_ID:-}
+      Razorpay__KeySecret: ${RAZORPAY_KEY_SECRET:-}
+      Razorpay__WebhookSecret: ${RAZORPAY_WEBHOOK_SECRET:-}
+      Billing__AllowMockPayments: ${ALLOW_MOCK_PAYMENTS:-false}
+    healthcheck: *service-health
+
+  ai:
+    build: { context: ., dockerfile: src/Services/Ai/ConsultHub.Ai/Dockerfile }
+    depends_on: { postgres: { condition: service_healthy } }
+    environment:
+      <<: *service-env
+      ConnectionStrings__AiPostgreSql: ${AI_DB_CONNECTION:-Host=postgres;Port=5432;Database=consulthub;Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}}
+      Services__Billing: http://billing:8080/
+      Services__Core: http://core:8080/
+      Ai__Providers__0: ${AI_PRIMARY_PROVIDER:-anthropic}
+      Ai__Providers__1: ${AI_FALLBACK_PROVIDER:-openai}
+      Anthropic__ApiKey: ${ANTHROPIC_API_KEY:-}
+      OpenAI__ApiKey: ${OPENAI_API_KEY:-}
+      Voyage__ApiKey: ${VOYAGE_API_KEY:-}
+      Tavily__ApiKey: ${TAVILY_API_KEY:-}
+      Deepgram__ApiKey: ${DEEPGRAM_API_KEY:-}
+      ElevenLabs__ApiKey: ${ELEVENLABS_API_KEY:-}
+      ElevenLabs__VoiceId: ${ELEVENLABS_VOICE_ID:-21m00Tcm4TlvDq8ikWAM}
+    healthcheck: *service-health
+
+  notifications:
+    build: { context: ., dockerfile: src/Services/Notifications/ConsultHub.Notifications/Dockerfile }
+    depends_on: { postgres: { condition: service_healthy } }
+    environment:
+      <<: *service-env
+      ConnectionStrings__NotificationsPostgreSql: ${NOTIFICATIONS_DB_CONNECTION:-Host=postgres;Port=5432;Database=consulthub;Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}}
+      Services__Identity: http://identity:8080/
+      Email__ApiKey: ${EMAIL_API_KEY:-}
+      Email__From: ${EMAIL_FROM:-ConsultHub <onboarding@resend.dev>}
+      Msg91__AuthKey: ${MSG91_AUTH_KEY:-}
+      Msg91__FlowTemplateId: ${MSG91_FLOW_TEMPLATE_ID:-}
+      Twilio__AccountSid: ${TWILIO_ACCOUNT_SID:-}
+      Twilio__AuthToken: ${TWILIO_AUTH_TOKEN:-}
+      Twilio__From: ${TWILIO_FROM:-}
+      Firebase__ProjectId: ${FIREBASE_PROJECT_ID:-}
+      Firebase__ClientEmail: ${FIREBASE_CLIENT_EMAIL:-}
+      Firebase__PrivateKey: ${FIREBASE_PRIVATE_KEY:-}
+      WhatsApp__AccessToken: ${WHATSAPP_ACCESS_TOKEN:-}
+      WhatsApp__PhoneNumberId: ${WHATSAPP_PHONE_NUMBER_ID:-}
+      WhatsApp__TemplateName: ${WHATSAPP_TEMPLATE_NAME:-consulthub_update}
+    healthcheck: *service-health
+
+  gateway:
+    build: { context: ., dockerfile: src/Gateway/ConsultHub.Gateway/Dockerfile }
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      Cors__Origins__0: ${WEB_ORIGIN:-http://localhost:3000}
+      Jwt__SigningKey: ${JWT_SIGNING_KEY:?set JWT_SIGNING_KEY in .env (openssl rand -base64 48)}
+    ports:
+      - "${GATEWAY_PORT:-8080}:8080"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health/live"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  web:
+    build:
+      context: ./web
+      args:
+        NEXT_PUBLIC_SITE_URL: ${WEB_ORIGIN:-http://localhost:3000}
+        NEXT_PUBLIC_SUPPORT_EMAIL: ${NEXT_PUBLIC_SUPPORT_EMAIL:-}
+        NEXT_PUBLIC_GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+        NEXT_PUBLIC_APPLE_CLIENT_ID: ${APPLE_CLIENT_ID:-}
+        NEXT_PUBLIC_FACEBOOK_APP_ID: ${FACEBOOK_APP_ID:-}
+        NEXT_PUBLIC_TURNSTILE_SITE_KEY: ${NEXT_PUBLIC_TURNSTILE_SITE_KEY:-}
+        NEXT_PUBLIC_POSTHOG_KEY: ${NEXT_PUBLIC_POSTHOG_KEY:-}
+        NEXT_PUBLIC_POSTHOG_HOST: ${NEXT_PUBLIC_POSTHOG_HOST:-https://us.i.posthog.com}
+        NEXT_PUBLIC_GA_MEASUREMENT_ID: ${NEXT_PUBLIC_GA_MEASUREMENT_ID:-}
+        NEXT_PUBLIC_CLARITY_ID: ${NEXT_PUBLIC_CLARITY_ID:-}
+        NEXT_PUBLIC_SENTRY_DSN: ${NEXT_PUBLIC_SENTRY_DSN:-}
+    depends_on: [gateway]
+    environment:
+      GATEWAY_URL: http://gateway:8080
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+    ports:
+      - "${WEB_PORT:-3000}:3000"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:3000/login > /dev/null || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  pgdata:

@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>ConsultHub.Logic</RootNamespace>
+  </PropertyGroup>
+</Project>

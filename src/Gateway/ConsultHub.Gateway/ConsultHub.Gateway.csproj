@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>ConsultHub.Gateway</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Yarp.ReverseProxy" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\BuildingBlocks\ConsultHub.Shared\ConsultHub.Shared.csproj" />
+    <ProjectReference Include="..\..\BuildingBlocks\ConsultHub.Shared.Security\ConsultHub.Shared.Security.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Your private settings: copied for local runs and EF tools, never published or put into Docker images. -->
+    <Content Update="appsettings.Local.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,1385 @@
+
+# **Business & Product Blueprint: Your Own AI + Human Consulting Platform**
+
+What you're describing is much bigger than a normal chatbot or career-guidance application. You're planning to build a **multi-domain AI-powered consulting and expert marketplace** where people can get guidance from AI consultants, book real human experts, discuss their problems, make better decisions, and receive continuous support through subscriptions.
+
+I would approach this as a long-term product company, not a one-time application development project.
+
+My recommendation is to build it as a **unified consulting platform with a modular architecture**, launch with a focused market, generate revenue early, and gradually expand into new domains.
+
+You should not launch every service on day one. Instead, build the foundation for all services and activate them in phases.
+
+## **1. Product vision**
+
+# **Your AI + Human Consulting Ecosystem**
+
+[How Infigon Uses AI to Transform Career Counselling](https://images.openai.com/static-rsc-4/JyTp2BisOYLTPxo3LIYpEH34dQotb64tMKFHokkeqTyfYbkkIg26KpDoTa5vIHJasYrhqarhCSF78gkdL7OcOMVBMOyE6Btw8QAThwCTmt-msHc6RZ5qC5FGWzcjrl1HCn5I2rx80i7ckJu4kQReL9k2MCpunPEaz_v_PayQwtA?purpose=inline)
+
+[infigonfutures.com](https://www.infigonfutures.com/blogs/posts/how-infigon-futures-uses-artificial-intelligence-in-career-counselling?utm_source=chatgpt.com)
+
+## **One platform. Multiple consultants. Every stage of life.**
+
+Users can consult an AI bot instantly or connect with verified human experts for personalized guidance.
+
+**AI Consultant**
+
+Instant, 24/7 guidance, assessments, recommendations and follow-ups.
+
+**Human Experts**
+
+Verified professionals, appointments, video calls and personalized advice.
+
+**Education**
+
+School students, college students and parents.
+
+**Professional Growth**
+
+Career development, job switches, interviews and workplace decisions.
+
+### **Suggested product positioning**
+
+**An intelligent personal guidance platform that combines AI consultants and verified human experts to help people make better decisions in education, careers, professional life and beyond.**
+
+Your product should eventually support:
+
+- Individual customers (B2C).
+- Schools and colleges (B2B).
+- Companies and HR departments (B2B).
+- Independent consultants and professional experts (expert marketplace).
+- Enterprise and institutional customers.
+
+## **2. All the service categories you can build**
+
+I would divide the product into 10 major service verticals.
+
+[India's First College Admission Counselling Platform | CollegeTips.in](https://images.openai.com/static-rsc-4/q5Iq2sehKyOG2GNs2JHz6eUMNHEy3YhYPsxCCZzbY8WJrz96H82iKFOid_hUwS0u7uh-307smW0nlF_Gw_DF4q4XpdFBnJWcDam9Pdo7dInJN0f_KCOpvXMvCw4-2xla12MUdqJm-ra0m41fsN4Xs8oHsPCc_dGWXEGFoR51VWU?purpose=inline)
+
+**1. Student counselling**
+
+- Subject and stream selection.
+- School-to-college guidance.
+- Course and university selection.
+- Competitive exam preparation strategy.
+- Higher education and scholarships.
+- Study habits and academic improvement.
+- Parent-student guidance.
+
+[Counseling Services in Hyderabad | Individual, Family & Child Counselling | Saanthwana](https://images.openai.com/static-rsc-4/CpGfbpNzI8jIPe_R_jOvzu_1vf_8W9bYDgVtWmt4AABaE4IxD3EDZX16syZ2PoL4jyNESHcOgGmRAR0ccTasfEMBxdl7z7xqgiSGaDmQx_SQFsNP4mchqQSWbgrhKGNSIlARyOcynsF1KruqG4zVMLIQP2sww7MjJYPvKi4btaY?purpose=inline)
+
+**2. Career counselling**
+
+- Career discovery and aptitude assessments.
+- Career roadmaps.
+- Job switching decisions.
+- Salary growth planning.
+- Career change and reskilling.
+- Resume and LinkedIn reviews.
+- Interview preparation.
+- Career breaks and returning to work.
+
+[Mentoring and support | Start Up Loans](https://images.openai.com/static-rsc-4/lx7Z0diO1veXKZ_k6z-ygKld6xpxQQNP9t2RnVuW__BtvJB_U_fvuoHl6c3-Kah2MReckR4gctEBLLuE7iBSw48JpicFrFxg6Qv-EzunGM41Itx5PwLu-K1RuLHmHxzV6ZDEWbsefGCtnh8w_Ya0fXAD6hQ4r8y2c9Bt70k48QM?purpose=inline)
+
+**3. Professional and business consulting**
+
+- Business idea evaluation.
+- Startup mentoring.
+- Leadership development.
+- Team and workplace issues.
+- Productivity consulting.
+- Entrepreneurship guidance.
+
+[Fee-Only Financial Planners & Investment Advisors, Bangalore](https://images.openai.com/static-rsc-4/Zo0gIK-ifzrDj_2-L__qCo4JIkEEUWloFusz4TrjpC1eOmtqTm_B88eIiwKIbk-J99caeOPXs7lReAz_zJwyDP0Otg8O7z-f_twvEghCDUTbo5GEanKZ83fytTrRI0gkWyGhZzpXcIeO3wg1mN2g5HYtcpAWcr8x48r4EcPNWZ0?purpose=inline)
+
+**4. Financial guidance**
+
+- Personal budgeting.
+- Financial literacy.
+- Debt-management education.
+- Financial planning education.
+- Tax awareness.
+- Investment education.
+
+[你可能比自己以为的更需要心理咨询GPS Lansing](https://images.openai.com/static-rsc-4/WaVsu9jUKQVDAmzXT119MpzBqi_mOViWCJSo8mpyADwXI-Naxopkel8wNOdOWgCLxMoIMrsTZ13X8XDzrf1N_DR6z-xJM6Y8gY62I_r9-4mvkQE6rpgd1o7bBR8E0UnsQXv4IsNQYI5VPzIRJYX-EFJnBW4O7Y1h_B616gZS1Xo?purpose=inline)
+
+**5. Mental wellness and emotional support**
+
+- Stress management.
+- Workplace burnout support.
+- Confidence and motivation.
+- Emotional wellbeing.
+- Access to qualified mental-health professionals.
+
+[Your Right](https://images.openai.com/static-rsc-4/Kdg7RZFbN-CLcW-pjYuCWuyjjRgE505kai5f7eeRSSNZP0MDHKpzDYCXM4JKM5u_L2omciSAY4GfUGoZSwYY3X7HhtP63VgVSFJEnxbYzp0ShDZr1rZ64yLQLpDUMs4cNpjpLxbyzHbas_kVNghs4MqW4ZL7TM_Rujty-NI9Jkg?purpose=inline)
+
+**6. Personal and family guidance**
+
+- Personal development.
+- Communication skills.
+- Family decision support.
+- Parenting education.
+- Relationship education.
+
+[Ray, Winton & Kelley | Blogs](https://images.openai.com/static-rsc-4/QdFBfaKZlWf19AOUA2965z8Pkw_dh3JT3NrjBdaAQj8steOrdK161mlSC-E4WOhFqMe2dc86yhzkaVTfda2Q4lyC-5a1NbW4Lph6mVobgJuhUm5zIFFNK9Ykx4sdPOauvA-4uuEVvG9CyBOrCbytsu7uEVnpm-BwABRVjnEs-Uw?purpose=inline)
+
+**7. Legal guidance**
+
+- General legal information.
+- Consumer rights awareness.
+- Employment-law awareness.
+- Access to qualified legal professionals.
+
+[Training on Effective Communication Skills for Administrative Professionals - ForElite Training Institute](https://images.openai.com/static-rsc-4/rRKENUtj_wSH_aKgvyZFQE_UBVyjqmsSyvnjZxtuNiN0csGZTsqv_JMTI6lNj4OQwUoej5Ruh-snuKOCzDZl59hEVGvNdeXQECujfKSDDZNaOW-__a1dH3voXBi3wf04AY6XDadi2qy21cVWzMuyktKWD59dE07uGnja22wRu_8?purpose=inline)
+
+**8. Skill and personal development**
+
+- Communication and English.
+- Public speaking.
+- Leadership.
+- Time management.
+- Personality and confidence development.
+- Learning roadmaps.
+
+[CLC Abroad — Study Abroad Consultancy | Right Course, Right College, Right Country](https://images.openai.com/static-rsc-4/YrITxIopGAYSzvrl7SpLAac6BhpoKNyJLWNSsiJiGDiM-k5ktbKH-QoLH-USgHdcFzca2ThQIM-NUOuimlEqdjqRRxSt0xxNSmupnyPRUn0OBVib8uOFe04lLw5ugCZstEUlUc0UFa4a1AQ0qpbktvnmGBx8WwBDRIdCykVE45I?purpose=inline)
+
+**9. International education and career**
+
+- Study-abroad planning.
+- University shortlisting.
+- Application guidance.
+- International career pathways.
+- Relocation and adaptation guidance.
+
+[Christoph Kroschke, Felix Kroschke: Anstiften, Anstoßen, Aufbauen – Murmann Verlag](https://images.openai.com/static-rsc-4/wlGzsP4ecVKjKbxQLt9fNIq0_pCx9KZdGGY1VKXbW7vlj20pY7Jwgb6-2f09aTU4PLPObIAS4w8hkUdBCmn90NhNyJ48Ksw8JdJ3sx6_xI4gpbD5OmO0WtREtxRplDXS2mmhOD58JhZPDSZNowcVfwdYr-3mGyMOw4-2t3bJ-Zs?purpose=inline)
+
+**10. Future specialist domains**
+
+- Technology and IT consulting.
+- Agriculture guidance.
+- Real estate education.
+- Government exam guidance.
+- Parenting and child development.
+- Retirement and life planning.
+
+Important: These are potential expansion categories, not all services you should activate immediately. Mental healthcare, legal advice and regulated financial advice require appropriately qualified professionals, clear boundaries and additional compliance. AI should not independently diagnose, prescribe, or make regulated professional decisions.
+
+## **3. Application features: complete product structure**
+
+This is where we should think beyond a basic chat application.
+
+Your platform should have four major interfaces, all connected to one central system.
+
+## **The four application portals**
+
+**A. Customer application**
+
+Main product
+
+Web application initially, followed by Android and iOS.
+
+- AI and human consultations.
+- Subscriptions and payments.
+- Personal dashboard and chat history.
+- Appointments and reports.
+- Personal goals and progress.
+
+**B. Expert / Consultant portal**
+
+- Expert registration and verification.
+- Profile and specialization.
+- Availability and appointment calendar.
+- Live chat and video consultations.
+- Earnings and payout dashboard.
+- Reviews and performance.
+
+**C. Institutional portal**
+
+- School and college accounts.
+- Student and employee management.
+- Bulk subscriptions.
+- Counselling campaigns.
+- Usage and outcome reports.
+- Institution-specific expert allocation.
+
+**D. Super Admin / Management portal**
+
+Business control
+
+- Users, subscriptions and revenue.
+- Expert approval and commission management.
+- AI configuration and knowledge management.
+- Support, complaints and refunds.
+- Marketing, coupons and referral management.
+- Analytics, audit logs and risk monitoring.
+
+### **3.1 Customer-side features**
+
+I would include these modules in the product blueprint.
+
+| Module             | Features                                      |
+| ------------------ | --------------------------------------------- |
+| Authentication     | Email, mobile OTP, Google login, social login |
+| User profile       | Education, occupation, interests, goals       |
+| Personal dashboard | Active plan, consultations, goals, history    |
+| AI consultants     | Domain-specific AI assistants                 |
+| Human experts      | Search, filter, compare, book                 |
+| Chat               | Text, attachments, reports, voice messages    |
+| Video              | One-to-one expert consultations               |
+| Assessments        | Career, aptitude, skills, personality         |
+| Reports            | Downloadable personalized PDF reports         |
+| Goals              | Action plans, milestones and reminders        |
+| Subscription       | Upgrade, downgrade, renewal, cancellation     |
+| Wallet/credits     | Consultation credits and usage                |
+| Notifications      | Email, SMS, push and WhatsApp                 |
+| Feedback           | Reviews, ratings and complaints               |
+| Support            | Help centre and customer support              |
+
+### **3.2 The most important feature: intelligent AI consultant**
+
+Don't build one generic chatbot and call it a consulting platform.
+
+Build a collection of specialized AI consultants.
+
+[AI Chatbots by UI Lib on Dribbble](https://images.openai.com/static-rsc-4/QISuc27fXPuVwlypIWJUJUrm0zc9QXoLpkWyM62zFIPfnY5F3UPdf07eLtL-RkcnETmbHGeQHmnJsvAyb5SkHYwaTZ8SjrUaeu57A-Pz87XpeMhdlKJjsfuQQI3gkzkUIWTAbFmZZQl0GbgBLRmTaABEexv_GvtvMhfFCsuiRaE?purpose=inline)
+
+[dribbble.com](https://dribbble.com/shots/22278221-AI-Chatbots?utm_source=chatgpt.com)
+
+Examples:
+
+- Career Consultant AI.
+- Student Guidance AI.
+- Job Switch Consultant AI.
+- Resume Expert AI.
+- Interview Coach AI.
+- Business Mentor AI.
+- Financial Education AI.
+- Communication Coach AI.
+- Personal Development AI.
+
+Every AI consultant should have its own:
+
+1. Domain-specific instructions and knowledge.
+2. Structured questions to understand the user's problem.
+3. User-context awareness, with permission.
+4. Recommendation and reasoning engine.
+5. Personalized action-plan generation.
+6. Follow-up reminders.
+7. Conversation history.
+8. Human expert escalation.
+
+**Example: Job-switch consultation**
+
+A working professional enters:
+
+"I have 3.5 years of .NET experience. I am earning ₹6 LPA and want to move to a product-based company."
+
+The AI consultant should:
+
+1. Understand the person's current role and experience.
+2. Collect skills, salary expectations and location preferences.
+3. Assess current technical strengths and gaps.
+4. Create a personalized learning roadmap.
+5. Recommend relevant job roles.
+6. Generate an interview preparation plan.
+7. Track progress.
+8. Offer a human career mentor when deeper guidance is needed.
+
+This is much more valuable than simply generating chatbot answers.
+
+### **3.3 Human consultant experience**
+
+[A better expert network | Office Hours](https://images.openai.com/static-rsc-4/Uwgb-0khoM747kMDo3lf1fdgmgm0HMu1AVVdiYWx6ckFLzm7jyMnqEs2odk08HcBmMkRX8rZI1tZzYWcZA5SBk_N1eFmpdotptOGKPnbNFAFfoYiKpgRSuSM-ybPRzeCiZ1RhDPxar4i1SkJy4wRExFOCU1AvPsR_NQj0N4PzKs?purpose=inline)
+
+[officehours.com](https://officehours.com/blog/building-a-better-expert-network?utm_source=chatgpt.com)
+
+Human experts need their own operational workflow:
+
+- Apply as an expert.
+- Upload qualifications and experience.
+- Identity and credential verification.
+- Select domain and specializations.
+- Define hourly or per-session pricing.
+- Set available time slots.
+- Accept or reject bookings.
+- Chat with assigned customers.
+- Conduct audio/video sessions.
+- Upload consultation summaries.
+- Recommend action plans.
+- Track earnings and payouts.
+- Receive ratings and feedback.
+
+You should also support different expert categories:
+
+| Expert type                | Consultation method                        |
+| -------------------------- | ------------------------------------------ |
+| Career counsellor          | Chat, audio, video                         |
+| Technical mentor           | Chat, video, screen sharing                |
+| Education counsellor       | Video, reports                             |
+| Business mentor            | Video, scheduled sessions                  |
+| Financial professional     | Video, secure document exchange            |
+| Mental-health professional | Appropriate confidential clinical workflow |
+
+Human experts should never see unrelated customer conversations or personal records.
+
+### **3.4 Advanced chat system**
+
+Chat should become one of your most important product assets.
+
+[slothUI: World's Laziest Design System | SaaS Chat Messaging UI by Samuel Oktavianus on Dribbble](https://images.openai.com/static-rsc-4/P8dnc9XwUsLaOGVBr9sWqCQzUoHz5sma8ZCg0C77i3ONS82OJH1bi8Ke-aVy0LY6PmWoIW9aT8ChXoC3aJNvQrnTzeracnfCCvInRY8kB226r9yJ2eYZPCL04KOU-h_WMq54XGzj9PAK05OHNVHHIIWNVXy_WKb9340eM_qT-5E?purpose=inline)
+
+[dribbble.com](https://dribbble.com/shots/24477988-slothUI-World-s-Laziest-Design-System-SaaS-Chat-Messaging-UI?utm_source=chatgpt.com)
+
+Build support for:
+
+- AI-only chat.
+- Human-only chat.
+- AI-to-human escalation.
+- AI and human collaborative consultation.
+- Conversation handover with user permission.
+- File and document sharing.
+- PDF reports.
+- Voice messages.
+- Chat search.
+- Conversation bookmarks.
+- Pinned recommendations.
+- Session summaries.
+- Follow-up messages.
+- Message feedback.
+- Unread indicators.
+- Typing indicators.
+- Read receipts.
+- Conversation export.
+- Blocking and reporting.
+- Secure retention and deletion controls.
+
+One especially valuable feature:
+
+**AI-to-human handover:** A user has a 30-minute conversation with AI. The AI creates a structured summary of the user's issue, goals, questions and previous recommendations. With the user's permission, the summary is shared with a human expert before the appointment.
+
+This saves the expert time and improves the consultation experience.
+
+## **4. Subscription plans and pricing strategy**
+
+This is where your business model becomes important.
+
+I would use a combination of:
+
+1. Monthly and yearly subscriptions.
+2. Pay-per-consultation.
+3. AI usage credits.
+4. Human expert session charges.
+5. Institutional annual contracts.
+6. Premium assessments and reports.
+
+**My strongest recommendation: Never offer unlimited human consultations in a low-cost subscription.**
+
+Human experts cost money, and unlimited consultations can destroy your margins.
+
+### **4.1 Proposed B2C subscription plans**
+
+These are suggested launch prices for the Indian market, not existing market averages.
+
+**Free**
+
+Acquisition plan
+
+# **₹0**
+
+- Basic AI consultation.
+- Limited daily messages.
+- Basic career guidance.
+- Limited conversation history.
+- Explore expert profiles.
+- Purchase individual consultations.
+
+**Basic**
+
+Entry paid plan
+
+# **₹199&#x20;**/ month
+
+- Higher AI message allowance.
+- Basic AI consultants.
+- Personalized recommendations.
+- Saved chat history.
+- Basic assessments.
+- Monthly progress summary.
+
+**Plus**
+
+Recommended
+
+# **₹499&#x20;**/ month
+
+- Everything in Basic.
+- Advanced specialist AI consultants.
+- Higher AI usage limits.
+- Detailed reports.
+- Career and skill roadmaps.
+- Goal tracking.
+- Priority AI responses.
+- Discounted human consultations.
+
+**Premium**
+
+High-value plan
+
+# **₹999&#x20;**/ month
+
+- Everything in Plus.
+- Higher AI usage limits.
+- Advanced assessments.
+- Monthly progress reports.
+- One limited human expert session credit, subject to a defined session cost cap.
+- Priority expert booking.
+- Personalized monthly action plan.
+
+**Annual plans**
+
+- Basic: ₹1,999/year.
+- Plus: ₹4,999/year.
+- Premium: ₹9,999/year.
+
+  Suggested introductory prices. Validate willingness to pay before fixing them.
+
+The annual prices above provide a discount compared with 12 monthly payments. You can test introductory offers during launch.
+
+### **4.2 Human consultation pricing**
+
+Keep human consultation pricing separate from AI subscriptions.
+
+| Service                   | Suggested customer price |
+| ------------------------- | ------------------------ |
+| 15-minute consultation    | ₹199–₹399                |
+| 30-minute consultation    | ₹399–₹799                |
+| 45-minute consultation    | ₹599–₹1,199              |
+| 60-minute consultation    | ₹799–₹1,999              |
+| Specialized senior expert | ₹1,500–₹5,000+           |
+
+Pricing depends on expertise, experience, domain and demand.
+
+For comparison, Mindler currently lists some assessment packages at ₹2,400 and career assessment plus counselling packages at ₹11,400. Topmate publishes career-coaching booking data with a ₹609 median for 1:1 calls in its November 2025–October 2026 dataset. These are different types of services, but useful pricing references.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.mindler.com\&sz=32)
+
+Career Assessment & Counselling+1
+
+
+
+### **4.3 How much commission should you charge experts?**
+
+I recommend starting with a transparent commission structure.
+
+| Expert acquisition channel                      | Platform commission |
+| ----------------------------------------------- | ------------------- |
+| Expert brings their own customer                | 10–15%              |
+| Customer discovers expert through your platform | 20–25%              |
+| Premium managed consultation                    | 25–30%              |
+
+For example:
+
+**Example: ₹1,000 consultation**
+
+# **₹1,000**
+
+Customer pays
+
+**₹1,000**
+
+Expert receives (80%)
+
+# **₹800**
+
+Your platform commission (20%)
+
+**₹200**
+
+Illustrative gross split, before payment gateway charges, applicable taxes, refunds and other adjustments.
+
+This makes it possible to recruit experts without charging them a high fixed subscription.
+
+Topmate's published pricing is a useful example of a marketplace using different commission rates depending on whether the customer comes through an expert's own link or the platform marketplace.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://topmate.io\&sz=32)
+
+Topmate+1
+
+
+
+### **4.4 Subscription management: how you control everything**
+
+Your Super Admin must have a complete subscription management engine.
+
+| Admin capability | Purpose                                 |
+| ---------------- | --------------------------------------- |
+| Create plan      | Launch new subscription plans           |
+| Edit plan        | Change prices and features              |
+| Feature access   | Enable/disable individual features      |
+| Usage limits     | Configure messages, credits and reports |
+| AI model limits  | Control expensive AI usage              |
+| Expert credits   | Allocate consultation entitlements      |
+| Discount codes   | Promotional campaigns                   |
+| Free trials      | Acquisition campaigns                   |
+| Renewals         | Automated recurring billing             |
+| Upgrades         | Immediate or prorated upgrades          |
+| Downgrades       | Apply at the next billing cycle         |
+| Refunds          | Full or partial refunds                 |
+| Cancellation     | Immediate or end-of-cycle cancellation  |
+| Plan analytics   | Track revenue and churn                 |
+
+**Important technical/business principle:** Don't hardcode features into individual subscription plans.
+
+Build a centralized entitlement system.
+
+For example:
+
+- `ai_messages_monthly = 300`
+- `expert_sessions_monthly = 0`
+- `career_reports = 2`
+- `advanced_ai_access = true`
+- `priority_support = false`
+
+Then you can introduce new plans, change limits and launch special offers without rebuilding the application.
+
+## **5. How your business will earn money**
+
+Don't depend on subscriptions alone. Build multiple revenue streams so your business isn't dependent on one customer segment.
+
+## **Your revenue ecosystem**
+
+**Subscriptions**
+
+# **Recurring**
+
+Monthly and annual plans.
+
+**Expert commission**
+
+# **10–30%**
+
+Revenue on consultations.
+
+**Paid reports**
+
+# **₹99–₹999**
+
+Assessments, reports and roadmaps.
+
+**Institutional contracts**
+
+# **B2B**
+
+Schools, colleges and companies.
+
+**Workshops**
+
+# **Paid events**
+
+Career sessions and expert webinars.
+
+**Premium packages**
+
+# **High value**
+
+Structured guidance programmes.
+
+### **Additional revenue opportunities**
+
+**A. Career development packages**
+
+Sell complete programmes rather than isolated consultations.
+
+| Package                        | Suggested price |
+| ------------------------------ | --------------- |
+| Career discovery               | ₹499            |
+| Career assessment + report     | ₹999            |
+| Job switch preparation         | ₹1,999          |
+| Resume + LinkedIn + interview  | ₹2,499          |
+| Complete career transformation | ₹4,999–₹9,999   |
+
+**B. School and college partnerships**
+
+You can sell annual access to institutions.
+
+| Institution plan | Suggested price            |
+| ---------------- | -------------------------- |
+| Small school     | ₹25,000–₹50,000/year       |
+| Medium school    | ₹50,000–₹1,00,000/year     |
+| Large school     | ₹1,00,000–₹2,50,000/year   |
+| College          | ₹1,00,000–₹5,00,000/year   |
+| Corporate        | Custom enterprise contract |
+
+Possible inclusions:
+
+- Student accounts.
+- AI career guidance.
+- Assessments.
+- Counsellor appointments.
+- Institution dashboard.
+- Student progress reports.
+- Career workshops.
+- Parent counselling sessions.
+
+These are proposed selling prices. You should validate them with actual institutional buyers.
+
+**C. Corporate employee assistance**
+
+Companies can purchase employee subscriptions.
+
+For example:
+
+- 100 employees.
+- Annual access.
+- AI career and professional development.
+- Expert consultations as a separate allowance.
+- Monthly anonymized usage reports.
+
+You could eventually become an employee career-development and wellbeing platform.
+
+## **6. Example: how much can you earn?**
+
+Let's model a hypothetical business after establishing a customer base.
+
+Illustrative monthly revenue model. Not a forecast or guaranteed income.
+
+## **Monthly revenue scenario**
+
+# **₹3,19,500**
+
+Monthly gross platform revenue
+
+| Revenue source                | Calculation           | Revenue       |
+| ----------------------------- | --------------------- | ------------- |
+| Basic subscribers             | 300 × ₹199            | ₹59,700       |
+| Plus subscribers              | 150 × ₹499            | ₹74,850       |
+| Premium subscribers           | 50 × ₹999             | ₹49,950       |
+| Human consultation commission | 100 × ₹200            | ₹20,000       |
+| Institutional contracts       | 2 × ₹50,000/year ÷ 12 | ₹8,333        |
+| Reports and packages          | Estimated             | ₹56,667       |
+| Workshops and other services  | Estimated             | ₹50,000       |
+| **Total**                     |                       | **₹3,19,500** |
+
+The institutional revenue is shown as a monthly equivalent. Reports and workshop figures are assumptions, not confirmed demand.
+
+Let's also consider three subscription-only scenarios.
+
+Monthly subscription revenue
+
+Illustrative subscriber mix using your proposed monthly prices.
+
+₹0₹400K₹800K₹1.2M₹1.6M500 users2,000 users5,000 users
+
+These numbers represent gross billing, not profit. You must deduct AI usage, taxes, payment fees, refunds, expert costs, support and marketing.
+
+### **What happens when your business scales?**
+
+Your platform has a potentially attractive business model because:
+
+- AI consultations can serve many users without a human expert for every interaction.
+- Subscription revenue is recurring.
+- Expert consultations provide additional revenue.
+- Institutional contracts can create predictable annual income.
+- Premium programmes can increase average revenue per customer.
+
+Your most important financial metric should be contribution margin per paying customer, not just total subscription revenue.
+
+# **7. Development in phases: what to build and when**
+
+This is the most important strategic decision.
+
+I would plan the product across approximately 18 months, with a commercial launch much earlier.
+
+## **18-month product roadmap**
+
+1. **Phase 0 – Business foundation**
+
+   Month 1
+
+   Research, positioning and validation
+   - Choose the first customer segment.
+   - Conduct 30–50 customer interviews.
+   - Validate subscription pricing.
+   - Recruit 5–10 potential experts.
+   - Create product branding and landing page.
+   - Get 2–3 institutional pilot commitments if possible.
+   - Define safety and privacy policies.
+
+     Deliverable: Validated business concept
+2. **Phase 1 – AI consulting MVP**
+
+   Months 2–4
+
+   First commercial release
+   - Customer registration.
+   - User profiles.
+   - AI career consultant.
+   - AI student consultant.
+   - AI job-switch consultant.
+   - AI chat and history.
+   - Free and paid subscriptions.
+   - Payment gateway.
+   - Usage limits.
+   - Basic admin dashboard.
+   - Feedback and support.
+
+     Deliverable: Launch and start earning
+3. **Phase 2 – Human expert marketplace**
+
+   Months 5–7
+
+   Introduce human consultations
+   - Expert registration and verification.
+   - Expert dashboard.
+   - Booking calendar.
+   - Availability management.
+   - Human chat.
+   - Video consultations.
+   - Expert commissions.
+   - Payout management.
+   - Reviews and ratings.
+   - AI-to-human handover.
+
+     Deliverable: AI + human platform
+4. **Phase 3 – Education ecosystem**
+
+   Months 8–10
+
+   Schools, colleges and students
+   - Institution registration.
+   - Bulk student accounts.
+   - Parent accounts and consent.
+   - Career assessments.
+   - Student progress dashboard.
+   - School/college reports.
+   - Group webinars.
+   - Institution subscriptions.
+   - Counsellor assignment.
+
+     Deliverable: B2B education revenue
+5. **Phase 4 – Professional ecosystem**
+
+   Months 11–13
+
+   Working professionals and companies
+   - Resume analysis.
+   - LinkedIn profile analysis.
+   - Interview simulation.
+   - Job-switch roadmap.
+   - Skill gap assessments.
+   - Company accounts.
+   - Employee subscriptions.
+   - Corporate reporting.
+   - Career workshops.
+
+     Deliverable: Professional and corporate market
+6. **Phase 5 – Multi-domain expansion**
+
+   Months 14–18
+
+   Become a multi-domain expert platform
+   - Business consulting.
+   - Financial education.
+   - Qualified mental-health services.
+   - Legal professional marketplace.
+   - Personal development.
+   - International education guidance.
+   - Specialized AI agents.
+   - Android and iOS applications.
+   - Advanced recommendation engine.
+   - Referral and affiliate ecosystem.
+
+     Deliverable: Multi-domain platform
+
+### **What I would NOT build in the first phase**
+
+Don't spend your first six months building:
+
+- 20 different AI consultants.
+- Native Android and iOS applications.
+- A complicated AI model training infrastructure.
+- International payments.
+- Every possible domain.
+- Advanced gamification.
+- An elaborate affiliate system.
+- A complex corporate HR integration.
+
+Start with a high-quality web application, validate demand, and use revenue to fund expansion.
+
+# **8. Production-ready application architecture**
+
+Even though you are the developer and don't need to budget for development labour, the architecture must support your long-term vision.
+
+I would design the system so new domains, consultants, subscription products and institutional services can be added without rebuilding the entire application.
+
+[Build your SaaS MVP or AI automation system (launch fast, scale smart) | Osdire](https://images.openai.com/static-rsc-4/70RNnGWCoYTmhcHZ6C5vrmXaQs-0Rh0QdDekEe0gUx6DHOWMCGgidUASytfyh0FVjg6_7Y7BV6nI8bXSUq8fqmI9TFyTqFW8gtXC_TJsmiaz0WWmuFuA2rZoJkAN2tmJGUgHtmt9KZXVZJ_MMhotWR9DsIIpBoRHtH4DZ3iUN6M?purpose=inline)
+
+[osdire.com](https://osdire.com/muhammad_musharaf/offer/i-will-build-your-saas-mvp-or-ai-automation-system-launch-fast-scale-smart?utm_source=chatgpt.com)
+
+### **Recommended architecture**
+
+| Layer          | Recommended approach                        |
+| -------------- | ------------------------------------------- |
+| Frontend       | Next.js / React                             |
+| Mobile future  | React Native or Flutter                     |
+| Backend        | ASP.NET Core Web API                        |
+| Database       | Microsoft SQL Server or PostgreSQL          |
+| Cache          | Redis                                       |
+| Real-time chat | SignalR                                     |
+| AI integration | Model-provider abstraction layer            |
+| AI knowledge   | RAG and vector search                       |
+| File storage   | Cloud object storage                        |
+| Video calls    | Managed video SDK                           |
+| Payments       | Razorpay / suitable Indian gateway          |
+| Notifications  | Email, SMS, WhatsApp and push               |
+| Hosting        | Managed cloud infrastructure                |
+| Monitoring     | Application monitoring and centralized logs |
+
+Your .NET backend can own the business rules, subscription entitlements, payments, booking workflow, expert payouts and authorization. AI providers should sit behind an abstraction layer so you can switch models without rewriting the business logic.
+
+### **Core application modules**
+
+I would establish these modules from the beginning:
+
+1. Identity and access management.
+2. Customer management.
+3. Organization and institution management.
+4. Expert management.
+5. Domain and service management.
+6. AI consultant orchestration.
+7. Chat and messaging.
+8. Consultation booking.
+9. Video session management.
+10. Subscription and billing.
+11. Payment and refund management.
+12. Wallet and credits ledger.
+13. Expert commission and payouts.
+14. Assessment engine.
+15. Reports and document generation.
+16. Notifications.
+17. Reviews and complaints.
+18. Customer support.
+19. Analytics and business intelligence.
+20. Audit and compliance management.
+
+### **A particularly important design decision**
+
+Build a **domain-driven, modular monolith first**, rather than immediately building 20 microservices.
+
+This means each business module has clear boundaries, independent responsibilities and well-defined interfaces. You can split out high-load modules later.
+
+It will be easier to manage as a solo developer and will avoid unnecessary cloud infrastructure costs.
+
+### **AI architecture**
+
+Your AI system should have:
+
+- Model selection and fallback.
+- Domain-specific agent configurations.
+- Prompt versioning.
+- Knowledge base management.
+- Retrieval-augmented generation (RAG).
+- Conversation memory controls.
+- Usage and token tracking.
+- AI response quality evaluation.
+- Safety filters.
+- Human escalation.
+- Cost monitoring per user and subscription.
+
+Don't train your own foundational AI model. Use established AI APIs initially and build your own consulting intelligence and domain knowledge on top of them.
+
+# **9. Additional features that can make the product stand out**
+
+These are features I would reserve for later phases.
+
+| Feature                                    | Business value               | Priority |
+| ------------------------------------------ | ---------------------------- | -------- |
+| Personalized life/career roadmap           | Strong retention             | High     |
+| AI voice consultant                        | Better engagement            | High     |
+| AI mock interviews                         | Strong professional use case | High     |
+| Expert matching engine                     | Better bookings              | High     |
+| AI assessment engine                       | Paid report revenue          | High     |
+| Consultation summaries                     | Better expert experience     | High     |
+| Multilingual AI (Hindi, English, regional) | Wider Indian market          | High     |
+| Family accounts                            | Education market             | Medium   |
+| Parent dashboard                           | Student market               | Medium   |
+| Expert webinars                            | Additional revenue           | Medium   |
+| AI document analysis                       | Premium feature              | Medium   |
+| Community and discussion groups            | Retention                    | Medium   |
+| Gamification and achievement badges        | Engagement                   | Medium   |
+| Expert certification programmes            | Marketplace trust            | Later    |
+| International expert marketplace           | Expansion                    | Later    |
+
+### **Five features I consider especially valuable**
+
+**1. My Personal Guidance Profile**
+
+A long-term user profile containing goals, education, work experience, interests, completed assessments and previous action plans. Users should control what gets retained and what is shared with experts.
+
+**2. My Decision Assistant**
+
+A structured decision-making tool for questions such as:
+
+- Should I change my job?
+- Should I pursue higher studies?
+- Should I switch from development to management?
+- Should I start a business?
+- Which course should I choose?
+
+It should compare alternatives, identify risks and uncertainties, and help the user decide rather than pretending to know the one correct answer.
+
+**3. My Progress Tracker**
+
+Users should see whether they are progressing toward their goals.
+
+**4. Expert Matching**
+
+Match users with experts based on domain, qualifications, experience, language, budget, availability and consultation feedback.
+
+**5. AI + Expert Collaborative Reports**
+
+AI prepares the initial analysis, the expert reviews and adds professional insights, and the user receives a structured final report.
+
+# **10. Other costs: how much money will you actually need?**
+
+Since you're developing the application yourself, your largest expenses will be infrastructure, AI consumption, expert operations, marketing and business administration.
+
+I would not recommend spending heavily before validating the product.
+
+## **10.1 One-time business setup costs**
+
+Indicative India planning estimates, not vendor quotations.
+
+| Expense                                           | Estimated cost        |
+| ------------------------------------------------- | --------------------- |
+| Company registration and professional assistance  | ₹10,000–₹25,000       |
+| Legal agreements and terms preparation            | ₹10,000–₹30,000       |
+| Privacy policy and compliance review              | ₹5,000–₹20,000        |
+| Trademark application and professional assistance | ₹5,000–₹15,000        |
+| Logo and brand identity                           | ₹0–₹10,000            |
+| Initial branding and marketing materials          | ₹3,000–₹10,000        |
+| **Estimated total**                               | **₹33,000–₹1,10,000** |
+
+You can start lean, but don't skip the legal and privacy work. Obtain professional advice on the right business entity, tax treatment and marketplace structure.
+
+## **10.2 Monthly operational expenses**
+
+| Expense                                  | Early-stage monthly budget |
+| ---------------------------------------- | -------------------------- |
+| Cloud hosting and backend infrastructure | ₹3,000–₹10,000             |
+| Database, backups and storage            | ₹1,000–₹4,000              |
+| AI API consumption                       | ₹3,000–₹15,000             |
+| Email services                           | ₹300–₹1,000                |
+| SMS and OTP                              | ₹500–₹2,000                |
+| WhatsApp notifications                   | ₹500–₹3,000                |
+| Monitoring and security tools            | ₹500–₹2,000                |
+| Video consultation services              | ₹1,000–₹5,000              |
+| Domain and miscellaneous services        | ₹200–₹500                  |
+| Marketing and advertising                | ₹5,000–₹20,000             |
+| **Total**                                | **₹15,000–₹62,500**        |
+
+These are lean planning allowances, not fixed prices. AI consumption, video usage and marketing can exceed these amounts as usage increases.
+
+Human expert payouts are additional and should generally be funded from the consultations they deliver.
+
+## **10.3 My recommended starting budget**
+
+Recommended starting approach
+
+# **₹1.5–2.5 lakh**
+
+**Initial business launch reserve**
+
+| Expense                            | Budget          |
+| ---------------------------------- | --------------- |
+| Legal and business setup           | ₹35,000         |
+| Initial cloud and AI reserve       | ₹20,000         |
+| Expert onboarding and verification | ₹15,000         |
+| Branding and launch                | ₹10,000         |
+| Initial marketing                  | ₹30,000         |
+| Miscellaneous and contingency      | ₹40,000–₹90,000 |
+
+**Suggested additional monthly operating reserve:** ₹20,000–₹40,000, adjusted to actual usage.
+
+You do not need to invest ₹10–20 lakh just to test this business.
+
+A sensible first target is to launch one excellent consulting category, establish paying customers and then expand.
+
+# **11. How to acquire customers and experts**
+
+A consulting marketplace has a two-sided challenge: you need customers and experts.
+
+You should build both sides together, but not at the same scale initially.
+
+## **Customer acquisition**
+
+[Career Counselling for Students | Lodestar](https://images.openai.com/static-rsc-4/gFJ5V_FKcc057wP6jsIQmJYYkoDyaYh9aSeVbslk_hoJFJMxGaeAXZhrnX2LN5vXFwNtgsHcObo8Xpv75k8U2g4iL4_3BnOgabk62Bbbkn_nMJ981d6r3oU11tDnbNDzEgqo70brC_tR4Y98b_A_sOSlQ9VDsYLzBUSYeOlest4?purpose=inline)
+
+**Students**
+
+- Free career assessment campaigns.
+- School and college partnerships.
+- Educational YouTube content.
+- Student ambassador programmes.
+- Referral rewards.
+
+[Techie works 3 hours, earns Rs 40 LPA; parents fear something is off - India Today](https://images.openai.com/static-rsc-4/RhbzwaiqYTfR3NfzLAEOVgYi9FbHqeM73dFDF_UMNUoVZn7eM994B-w2soAEWCh6q50oaNs7utP6f-ayiDh5MKJ93rXj9VPNEYMYTE8aVr30g9jdlROXhFT9bCpKW-Rf8EnPb-VTLvvSLnZnYmvBGQp1EQs2YgJWAP_uW-663VM?purpose=inline)
+
+**Working professionals**
+
+- LinkedIn content.
+- Resume review campaigns.
+- Free interview preparation tools.
+- Job-switch webinars.
+- Technology community partnerships.
+
+[Evenflow: Evenflow raises undisclosed bridge round, readying for IPO in 2027 - The Economic Times](https://images.openai.com/static-rsc-4/BPw01vtI_pfmGppysLajj43c-lpDwc_M-PjRT7I7_uyxBR7n6rrKnBmLiJiTPqTctUa2Gvc27IErNGe41V3RVO74jar_9-C1as4dtmNYh7XGIv13Pa19qE1Ttb_bfKQQrpDDyU8G1QifDQVWxPoESyay-0hJGDR5H0plJP0C31Y?purpose=inline)
+
+**Businesses**
+
+- Direct B2B sales.
+- Founder and HR communities.
+- Corporate workshops.
+- Employee development pilots.
+
+### **Your free acquisition tools**
+
+These can attract users even before they subscribe:
+
+- Free career-interest test.
+- Free resume score.
+- Free interview question generator.
+- Free career roadmap preview.
+- Free skill gap analysis.
+- Free AI student guidance.
+- Free career decision comparison.
+
+The user gets an initial result and can purchase a detailed report, premium AI access or human consultation.
+
+## **Expert acquisition**
+
+Start with a small, high-quality expert network.
+
+My target would be:
+
+| Domain                       | Initial experts |
+| ---------------------------- | --------------- |
+| Career counsellors           | 3               |
+| IT and technical mentors     | 3               |
+| Education counsellors        | 2               |
+| Resume/interview specialists | 2               |
+| Business mentors             | 2               |
+| **Total**                    | **12**          |
+
+Initially, recruit experts individually. Verify their qualifications, identity, experience, references and professional standing as applicable.
+
+Don't onboard hundreds of experts without customers. That creates operational overhead without generating revenue.
+
+# **12. Important legal, safety and compliance requirements**
+
+Because your platform may serve students, professionals and people seeking personal guidance, this is a critical area.
+
+### **A. Data protection**
+
+India's Digital Personal Data Protection Rules, 2025 were notified in November 2025. The implementation schedule is phased. You should design the platform around consent, purpose limitation, security safeguards, retention policies and users' rights from the beginning.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.pib.gov.in\&sz=32)
+
+Press Information Bureau+1
+
+
+
+Implement:
+
+- Explicit privacy consent.
+- Clear purposes for collecting information.
+- User data access and correction workflows.
+- Data deletion and retention policies.
+- Secure file storage.
+- Encryption in transit and at rest.
+- Access control and audit logs.
+- Breach response procedures.
+- Separate permissions for sharing chat histories with experts.
+
+### **B. Children and students**
+
+For students under 18, design parent/guardian consent workflows and age-appropriate protections.
+
+The DPDP Rules include specific provisions for verifiable parental consent before processing children's personal data, subject to applicable exemptions.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://indiacode.ecourtsindia.com\&sz=32)
+
+IndiaCode+1
+
+
+
+Your school portal should support:
+
+- Parent/guardian authorization.
+- Institution-specific access.
+- Restricted student profiles.
+- Appropriate expert communication controls.
+- Confidentiality and safeguarding procedures.
+
+### **C. Professional qualifications**
+
+Do not allow someone to register as a psychologist, lawyer or financial adviser simply by selecting a category.
+
+Create different verification rules for different professions.
+
+For example:
+
+- Mental-health professionals: verify applicable professional qualifications and registrations.
+- Legal professionals: verify bar enrolment and applicable professional eligibility.
+- Financial professionals: verify relevant SEBI or other applicable registrations for regulated activities.
+
+For mental-health services, maintain a clear separation between general AI wellness support and clinical services. The Government's Tele-MANAS programme is an example of an established tele-mental-health service ecosystem.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.dghs.mohfw.gov.in\&sz=32)
+
+dghs.mohfw\.gov.in
+
+
+
+### **D. Other business requirements**
+
+Also account for:
+
+- GST and invoicing.
+- Payment gateway KYC.
+- Refund and cancellation policies.
+- Marketplace commission accounting.
+- Expert payout and TDS considerations.
+- Consumer protection requirements.
+- Advertising and marketing claims.
+- Data processing agreements with vendors.
+- Incident response and disaster recovery.
+
+Have a CA and an India-based technology/privacy lawyer review your actual business model before launch. In particular, confirm GST treatment for subscriptions, consultation fees and marketplace commissions rather than assuming all three have identical treatment.
+
+# **13. Admin dashboard: the business control centre**
+
+This is an area I would invest significant product-design effort in.
+
+You are not just managing an application. You are managing a marketplace, subscription business and AI service.
+
+Your Super Admin dashboard should have these sections:
+
+## **Super Admin dashboard**
+
+Registered users
+
+# **12,450**
+
+Illustrative dashboard data
+
+Active subscribers
+
+# **1,250**
+
+Illustrative dashboard data
+
+Verified experts
+
+# **85**
+
+Illustrative dashboard data
+
+Monthly revenue
+
+# **₹4.8L**
+
+Illustrative dashboard data
+
+**Management modules**
+
+User management
+
+AI management
+
+Plans & billing
+
+Revenue & payouts
+
+Expert management
+
+Appointments
+
+Institutions
+
+Analytics
+
+Marketing
+
+Compliance
+
+Support
+
+System settings
+
+### **Business analytics you must monitor**
+
+- Monthly recurring revenue (MRR).
+- Annual recurring revenue (ARR).
+- New subscribers.
+- Subscription cancellations.
+- Customer acquisition cost (CAC).
+- Customer lifetime value (LTV).
+- AI cost per user.
+- Average revenue per user.
+- Human consultation booking rate.
+- Expert commission revenue.
+- Expert utilization.
+- Customer satisfaction.
+- Refund percentage.
+- Customer retention.
+- Contribution margin.
+
+You should be able to see exactly which domain, consultant, subscription and marketing channel is making money.
+
+# **14. My strategic recommendation: How I would launch this company**
+
+After considering your business model, technical capabilities, operating costs and potential markets, I would make one important decision.
+
+My recommendation
+
+# **Launch with Career + Professional Guidance**
+
+Don't start as an everything-for-everyone consulting platform.
+
+[Best Career Options After 12th Science: How to Choose | SST](https://images.openai.com/static-rsc-4/Em53InuitiCoQqNC40F3NfB3Ha_fia5gJND0_rpm9p-pPSuRcXTtiDf5Etwv6Rac8rnc1QmY9oTRD7haNd5m-tEtDxkbw24DB5yJFqj8eY0wiOq0iv_MW8uwyRLOtiptpspm-YkAiJdo_7Uq3ZWc1kS3ifg1kmKhhsKFDYR6A0U?purpose=inline)
+
+[scaler.com](https://www.scaler.com/school-of-technology/guide/best-career-options-after-12th-science?utm_source=chatgpt.com)
+
+Start with:
+
+1. Career guidance AI.
+2. Job-switch AI.
+3. Resume and interview AI.
+4. Human career counsellors.
+5. Human technical mentors.
+6. Personalized career roadmaps.
+7. Paid expert consultations.
+
+**Why?** These services have clear customer problems, measurable outcomes, opportunities for repeat engagement and relatively straightforward initial operations compared with clinical or regulated professional services.
+
+### **Your first 12-month business targets**
+
+These are targets to work toward, not guaranteed results.
+
+| Metric                  | Month 3 | Month 6 | Month 12 |
+| ----------------------- | ------- | ------- | -------- |
+| Registered users        | 300     | 1,500   | 10,000   |
+| Paying subscribers      | 30      | 150     | 1,000    |
+| Verified experts        | 5       | 15      | 40       |
+| Institutional customers | 0       | 1       | 5        |
+| Active service domains  | 1       | 2       | 4        |
+
+I would judge success by paying customers, repeat usage and customer outcomes, rather than downloads.
+
+## **15. Your actual launch checklist**
+
+**Company launch progress**
+
+0/18 completed
+
+**Business**
+
+Finalize product vision and positioning
+
+Choose business name and check trademark availability
+
+Validate customer demand and pricing
+
+Prepare business and legal documentation
+
+**Product**
+
+Prepare complete product requirements document
+
+Design customer and expert experiences
+
+Define subscription and entitlement engine
+
+Finalize AI consultant architecture
+
+Define admin and business dashboards
+
+**Operations**
+
+Recruit first 5–10 experts
+
+Define verification and payout policies
+
+Set up customer support
+
+Prepare privacy, safety and escalation policies
+
+**Launch**
+
+Build and test the first release
+
+Set up payment and subscriptions
+
+Run beta with real customers
+
+Measure retention and AI costs
+
+Launch paid plans
+
+# **16. Let's finalize the business direction**
+
+Before moving into the detailed product blueprint, there are a few foundational decisions I want to establish.
+
+I have my recommended defaults below, but you should make the final decisions.
+
+# **Product foundation decisions**
+
+**1. Who should be your initial target customers?**
+
+Students only
+
+Working professionals only
+
+Both students and working professionals
+
+Everyone from day one
+
+**2. Which services should be available at launch?**
+
+Career + job switch + professional guidance (recommended)
+
+Education + student counselling
+
+Multiple consulting domains
+
+**3. Which platform should launch first?**
+
+Professional web application first
+
+Web + Android simultaneously
+
+Web + Android + iOS
+
+**4. Initial target market**
+
+India first, international expansion later
+
+India and international simultaneously
+
+**5. Your initial non-development investment**
+
+₹1–2 lakh
+
+₹2–3 lakh
+
+₹3–5 lakh
+
+₹5 lakh or more
+
+**6. Do you already have a brand name?**
+
+Submit product decisions&#x20;
+
+**What I want to create with you next:** A complete professional Product Requirements Document (PRD), including every screen, module, user journey, subscription feature matrix, expert workflow, admin controls, business rules, operational costs and monetization strategy.
+
+The ultimate objective is to build a product that can grow into a substantial consulting technology company, rather than just another AI chatbot website.

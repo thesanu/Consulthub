@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+/*
+ * ConsultHub theme: indigo/violet on deep navy, matching the Seema IT Solutions apps (SITS site and admin).
+ * All brand colours live here. To change the look, edit only these variables.
+ * Light and dark are both first class; the choice is stored per visitor and defaults to the system setting.
+ */
+:root {
+  --ink: #0f172a;
+  --paper: #f4f5fb;
+  --surface: #ffffff;
+  --surface-2: #f8f9fe;
+  --line: #e2e5f1;
+  --muted: #5b6478;
+  --brand: #4f46e5;
+  --brand-hover: #4338ca;
+  --brand-ink: #4338ca;
+  --brand-soft: #eef0ff;
+  --accent: #7c3aed;
+  --highlight: #f59e0b;
+  --danger: #b42318;
+  --danger-soft: #fdecea;
+  --ok: #157f4a;
+  --ok-soft: #e4f6ec;
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 24px rgba(15, 23, 42, 0.06);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --ink: #e8eaf8;
+  --paper: #0a0f1f;
+  --surface: #111833;
+  --surface-2: #0e1530;
+  --line: #243055;
+  --muted: #9aa5c6;
+  --brand: #6366f1;
+  --brand-hover: #4f46e5;
+  --brand-ink: #a5b4fc;
+  --brand-soft: rgba(99, 102, 241, 0.16);
+  --accent: #a78bfa;
+  --highlight: #fbbf24;
+  --danger: #fca5a5;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --ok: #6ee7b7;
+  --ok-soft: rgba(52, 211, 153, 0.14);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-soft: var(--brand-soft);
+  --color-accent: var(--accent);
+  --color-marigold: var(--highlight);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --shadow-card: var(--shadow);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html { background: var(--paper); color: var(--ink); scroll-behavior: smooth; }
+body { font-family: var(--font-sans); line-height: 1.55; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+h1, h2, h3 { font-weight: 650; letter-spacing: -0.02em; }
+
+:focus-visible { outline: 3px solid var(--highlight); outline-offset: 2px; border-radius: 6px; }
+::selection { background: var(--brand); color: #fff; }
+
+/* Brand gradient used on hero text, brand panels and key buttons */
+.bg-brand-gradient { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 55%, #a855f7 100%); }
+.text-brand-gradient { background: linear-gradient(135deg, #6366f1, #a855f7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-glow { background:
+  radial-gradient(60rem 28rem at 15% -10%, color-mix(in srgb, var(--brand) 22%, transparent), transparent 60%),
+  radial-gradient(50rem 26rem at 95% 0%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 60%); }
+.grid-fade { background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 44px 44px; mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 70%); opacity: .45; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Skeleton shimmer for loading states */
+@keyframes shimmer { 100% { transform: translateX(100%); } }
+.skeleton { position: relative; overflow: hidden; background: var(--line); border-radius: 8px; }
+.skeleton::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--surface) 60%, transparent), transparent); animation: shimmer 1.4s infinite; }
+
+/* Rendered markdown (chat replies and reports) */
+.prose-ch { font-size: 0.96rem; max-width: 72ch; }
+.prose-ch > * + * { margin-top: 0.75em; }
+.prose-ch h1 { font-size: 1.7rem; line-height: 1.2; margin-top: 0; }
+.prose-ch h2 { font-size: 1.2rem; margin-top: 1.6em; padding-top: 0.7em; border-top: 1px solid var(--line); }
+.prose-ch h3 { font-size: 1.02rem; margin-top: 1.2em; }
+.prose-ch ul { list-style: disc; padding-left: 1.3em; }
+.prose-ch ol { list-style: decimal; padding-left: 1.3em; }
+.prose-ch li + li { margin-top: 0.25em; }
+.prose-ch strong { font-weight: 650; }
+.prose-ch a { color: var(--brand-ink); text-decoration: underline; text-underline-offset: 2px; }
+.prose-ch table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+.prose-ch th, .prose-ch td { border: 1px solid var(--line); padding: 0.4em 0.6em; text-align: left; }
+.prose-ch code { background: var(--brand-soft); padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+.prose-ch blockquote { border-left: 3px solid var(--highlight); padding-left: 0.9em; color: var(--muted); }
+
+@media print {
+  .no-print { display: none !important; }
+  html, body { background: #fff !important; color: #111 !important; }
+  .print-page { box-shadow: none !important; border: none !important; padding: 0 !important; background: #fff !important; color: #111 !important; }
+  .print-page .prose-ch a { color: #111; }
+}

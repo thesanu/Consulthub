@@ -1,0 +1,34 @@
+{
+  "ConnectionStrings": {
+    "IdentitySqlServer": "Server=YOUR_SQL_SERVER;Database=Consult_Hub;User ID=YOUR_SQL_USER;Password=YOUR_SQL_PASSWORD;TrustServerCertificate=True;MultipleActiveResultSets=True;Encrypt=True"
+  },
+  "Seed": {
+    "AdminEmail": "admin@yourdomain.com",
+    "AdminPassword": "ChangeMe12345",
+    "AdminName": "Platform Admin"
+  },
+  "Email": {
+    "ApiKey": "",
+    "From": "ConsultHub <no-reply@yourdomain.com>"
+  },
+  "Google": {
+    "ClientId": ""
+  },
+  "Apple": {
+    "ClientId": ""
+  },
+  "Facebook": {
+    "AppId": "",
+    "AppSecret": ""
+  },
+  "Msg91": {
+    "AuthKey": "",
+    "OtpTemplateId": ""
+  },
+  "Turnstile": {
+    "SecretKey": ""
+  },
+  "Sentry": {
+    "Dsn": ""
+  }
+}

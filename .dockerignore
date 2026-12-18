@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/.next/
+.git/
+.env
+*.zip
+**/appsettings.Local.json

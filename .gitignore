@@ -1,0 +1,15 @@
+bin/
+obj/
+node_modules/
+dist/
+.next/
+.vs/
+.idea/
+*.user
+.env
+*.log
+*.zip
+appsettings.Local.json
+**/appsettings.Local.json
+web/.env.local
+.env.*.local

@@ -1,0 +1,31 @@
+{
+  "ConnectionStrings": {
+    "NotificationsSqlServer": "Server=YOUR_SQL_SERVER;Database=Consult_Hub;User ID=YOUR_SQL_USER;Password=YOUR_SQL_PASSWORD;TrustServerCertificate=True;MultipleActiveResultSets=True;Encrypt=True"
+  },
+  "Email": {
+    "ApiKey": "",
+    "From": "ConsultHub <no-reply@yourdomain.com>"
+  },
+  "Msg91": {
+    "AuthKey": "",
+    "FlowTemplateId": ""
+  },
+  "Twilio": {
+    "AccountSid": "",
+    "AuthToken": "",
+    "From": ""
+  },
+  "Firebase": {
+    "ProjectId": "",
+    "ClientEmail": "",
+    "PrivateKey": ""
+  },
+  "WhatsApp": {
+    "AccessToken": "",
+    "PhoneNumberId": "",
+    "TemplateName": "consulthub_update"
+  },
+  "Sentry": {
+    "Dsn": ""
+  }
+}

@@ -1,0 +1,57 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { global-json-file: global.json }
+      - run: dotnet restore ConsultHub.sln
+      - run: dotnet build ConsultHub.sln --no-restore -c Release
+      - run: dotnet test ConsultHub.sln --no-build -c Release --logger "trx;LogFileName=results.trx"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-results, path: "**/TestResults/*.trx" }
+
+  web:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: web } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: web/package-lock.json }
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+        env: { NEXT_TELEMETRY_DISABLED: 1 }
+      - run: npm audit --omit=dev --audit-level=high
+
+  docker:
+    needs: [backend, web]
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - { name: gateway, file: src/Gateway/ConsultHub.Gateway/Dockerfile, context: . }
+          - { name: identity, file: src/Services/Identity/ConsultHub.Identity/Dockerfile, context: . }
+          - { name: core, file: src/Services/Core/ConsultHub.Core/Dockerfile, context: . }
+          - { name: billing, file: src/Services/Billing/ConsultHub.Billing/Dockerfile, context: . }
+          - { name: ai, file: src/Services/Ai/ConsultHub.Ai/Dockerfile, context: . }
+          - { name: notifications, file: src/Services/Notifications/ConsultHub.Notifications/Dockerfile, context: . }
+          - { name: web, file: web/Dockerfile, context: web }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: Build ${{ matrix.name }} image (not pushed on pull requests)
+        uses: docker/build-push-action@v6
+        with:
+          context: ${{ matrix.context }}
+          file: ${{ matrix.file }}
+          push: false
+          cache-from: type=gha,scope=${{ matrix.name }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.name }}

@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>ConsultHub.Core</RootNamespace>
+    <DatabaseProvider Condition="'$(DatabaseProvider)' == ''">$(CONSULTHUB_DB_PROVIDER)</DatabaseProvider>
+    <DatabaseProvider Condition="'$(DatabaseProvider)' == ''">SqlServer</DatabaseProvider>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+  <!-- Migrations are provider-specific. Only compile the selected provider's set. -->
+  <ItemGroup>
+    <Compile Remove="Data/Migrations/**/*.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DatabaseProvider)' == 'SqlServer'">
+    <Compile Include="Data/Migrations/SqlServer/**/*.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DatabaseProvider)' == 'PostgreSql'">
+    <Compile Include="Data/Migrations/PostgreSql/**/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BuildingBlocks\ConsultHub.Shared\ConsultHub.Shared.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\ConsultHub.Shared.Security\ConsultHub.Shared.Security.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\ConsultHub.Shared.Platform\ConsultHub.Shared.Platform.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\ConsultHub.Logic\ConsultHub.Logic.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Your private settings: copied for local runs and EF tools, never published or put into Docker images. -->
+    <Content Update="appsettings.Local.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,43 @@
+name: Release images
+# Pushes container images to GitHub Container Registry (ghcr.io) when you create a version tag such as v1.0.0.
+on:
+  push: { tags: ["v*"] }
+permissions: { contents: read, packages: write }
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - { name: gateway, file: src/Gateway/ConsultHub.Gateway/Dockerfile, context: . }
+          - { name: identity, file: src/Services/Identity/ConsultHub.Identity/Dockerfile, context: . }
+          - { name: core, file: src/Services/Core/ConsultHub.Core/Dockerfile, context: . }
+          - { name: billing, file: src/Services/Billing/ConsultHub.Billing/Dockerfile, context: . }
+          - { name: ai, file: src/Services/Ai/ConsultHub.Ai/Dockerfile, context: . }
+          - { name: notifications, file: src/Services/Notifications/ConsultHub.Notifications/Dockerfile, context: . }
+          - { name: web, file: web/Dockerfile, context: web }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with: { registry: ghcr.io, username: "${{ github.actor }}", password: "${{ secrets.GITHUB_TOKEN }}" }
+      - uses: docker/metadata-action@v5
+        id: meta
+        with:
+          images: ghcr.io/${{ github.repository_owner }}/consulthub-${{ matrix.name }}
+          tags: |
+            type=semver,pattern={{version}}
+            type=raw,value=latest
+      - uses: docker/build-push-action@v6
+        with:
+          context: ${{ matrix.context }}
+          file: ${{ matrix.file }}
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          build-args: |
+            NEXT_PUBLIC_SITE_URL=${{ vars.NEXT_PUBLIC_SITE_URL }}
+            NEXT_PUBLIC_GOOGLE_CLIENT_ID=${{ vars.NEXT_PUBLIC_GOOGLE_CLIENT_ID }}
+            NEXT_PUBLIC_TURNSTILE_SITE_KEY=${{ vars.NEXT_PUBLIC_TURNSTILE_SITE_KEY }}
+          cache-from: type=gha,scope=${{ matrix.name }}

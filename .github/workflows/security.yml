@@ -1,0 +1,36 @@
+name: Security
+on:
+  push: { branches: [main] }
+  pull_request:
+  schedule: [{ cron: "0 3 * * 1" }]   # every Monday 03:00 UTC
+permissions: { contents: read, security-events: write }
+
+jobs:
+  codeql:
+    runs-on: ubuntu-latest
+    strategy: { matrix: { language: [csharp, javascript-typescript] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        if: matrix.language == 'csharp'
+        with: { global-json-file: global.json }
+      - uses: github/codeql-action/init@v3
+        with: { languages: "${{ matrix.language }}" }
+      - uses: github/codeql-action/autobuild@v3
+      - uses: github/codeql-action/analyze@v3
+
+  dependency-review:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/dependency-review-action@v4
+        with: { fail-on-severity: high }
+
+  # Baseline scan against your STAGING site. Set repository variable STAGING_URL (e.g. https://staging.yourdomain.com).
+  zap-baseline:
+    if: github.event_name == 'schedule' && vars.STAGING_URL != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: zaproxy/action-baseline@v0.12.0
+        with: { target: "${{ vars.STAGING_URL }}", fail_action: false }

@@ -1,0 +1,8 @@
+{
+  "ConnectionStrings": {
+    "CoreSqlServer": "Server=YOUR_SQL_SERVER;Database=Consult_Hub;User ID=YOUR_SQL_USER;Password=YOUR_SQL_PASSWORD;TrustServerCertificate=True;MultipleActiveResultSets=True;Encrypt=True"
+  },
+  "Sentry": {
+    "Dsn": ""
+  }
+}

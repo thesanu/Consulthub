@@ -1,0 +1,16 @@
+{
+  "ConnectionStrings": {
+    "BillingSqlServer": "Server=YOUR_SQL_SERVER;Database=Consult_Hub;User ID=YOUR_SQL_USER;Password=YOUR_SQL_PASSWORD;TrustServerCertificate=True;MultipleActiveResultSets=True;Encrypt=True"
+  },
+  "Razorpay": {
+    "KeyId": "",
+    "KeySecret": "",
+    "WebhookSecret": ""
+  },
+  "Billing": {
+    "AllowMockPayments": true
+  },
+  "Sentry": {
+    "Dsn": ""
+  }
+}
